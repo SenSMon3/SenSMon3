@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" role="img" aria-labelledby="title desc">
+  <title id="title">Triage Desk</title>
+  <desc id="desc">Review the two charges behind a billing suggestion.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #163642 }
+    .name { font-size: 23px; font-weight: 700; letter-spacing: -.75px }
+    .detail { font-size: 16px; fill: #34515a }
+    .short { display: none }
+    @media (max-width: 312px) {
+      .name { font-size: 31px; letter-spacing: -1.2px }
+      .detail, .link { display: none }
+      .short { display: inline; font-size: 26px; fill: #34515a }
+    }
+    .bill { animation: pull 10s ease-in-out -8.25s infinite }
+    .mark { animation: mark 10s ease-in-out -8.25s infinite; transform-origin: 41px 33px }
+    .seal { animation: confirm 10s ease-in-out -8.25s infinite; transform-origin: 98px 61px }
+    @keyframes pull {
+      0%, 100% { transform: translateY(0) }
+      5%, 10% { transform: translateY(18px) }
+      18% { transform: translateY(-2px) }
+      21%, 100% { transform: translateY(0) }
+    }
+    @keyframes mark { 5%, 18% { transform: scaleX(0) } 25%, 100% { transform: scaleX(1) } }
+    @keyframes confirm {
+      0%, 100% { transform: scale(1) }
+      4%, 24% { transform: scale(0) }
+      28% { transform: scale(1.12) }
+      32%, 100% { transform: scale(1) }
+    }
+    @media (max-width: 188px) {
+      .name { font-size: 32px; letter-spacing: -1.4px }
+      .short { font-size: 28px; letter-spacing: -.8px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+    }
+  </style>
+  <rect width="400" height="100" rx="13" fill="#FEF2DE"/>
+  <circle cx="66" cy="50" r="38" fill="#F7D997"/>
+  <g fill="none" stroke="#163642" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="link" d="M368 31l12-12m-10 0h10v10" opacity=".65"/>
+    <path d="M12 80h97m-85 5h49m12 0h13" stroke="#daaf69" stroke-width="1.5"/>
+    <path d="M18 32l5 4m-3-13 6 6m79-9 4-5m-1 13 8-3"/>
+    <path d="M28 41L59 18q5-5 11 0l31 23v38H28z" fill="#e99e45"/>
+    <g class="bill">
+      <rect x="37" y="13" width="54" height="48" rx="3" fill="#fffef6"/>
+      <path d="M45 21h14m5 0h4" stroke-width="2.4"/>
+      <path class="mark" d="M43 27h42v22H43z" fill="#fbc25e" stroke="none"/>
+      <path d="M46 33h10m-10 10h10" stroke-width="1.6"/>
+      <g font-size="10" font-weight="700" stroke="none">
+        <text x="59" y="36">$249</text><text x="59" y="46">$249</text>
+      </g>
+    </g>
+    <path d="M28 40l36 22 37-22v35q0 4-4 4H32q-4 0-4-4Z" fill="#ffcc6b"/>
+    <path d="M29 77l26-20m18 0 27 20"/>
+    <path d="M32 75h50" stroke="#f9e0a0" stroke-width="2.5"/>
+    <g class="seal">
+      <circle cx="98" cy="61" r="15" fill="#1e8675"/>
+      <path d="M91 61l5 5 9-10" stroke="#fffdf0" stroke-width="3.3"/>
+    </g>
+  </g>
+  <text x="133" y="45" class="name">Triage Desk</text>
+  <text x="133" y="71" class="detail">Review AI ticket routing.</text>
+  <text x="133" y="77" class="short">AI ticket review</text>
+</svg>
