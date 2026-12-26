@@ -1,4 +1,4 @@
-I write LLM services in Python and Java, with Vue 3 and TypeScript on the front end.
+I write LLM services in Python and Java, with Vue 3 and TypeScript on the front end. · [简体中文](https://github.com/SenSMon3/SenSMon3/blob/main/README.zh-CN.md)
 
 <p align="center">
   <a href="https://sensmon3.github.io/model-ferry/"><img width="49%" src="demos/model-ferry.svg" alt="Model Ferry — Reroute a slow LLM request."></a>
