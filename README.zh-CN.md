@@ -1,12 +1,8 @@
-我做大模型网关和 Agent 调度。你问到一半改了口，**[Signal&nbsp;Yard](https://github.com/SenSMon3/signal-yard/blob/main/README.zh-CN.md)** 会拦下迟到的旧回答。
+我写大模型网关 [Model&nbsp;Ferry](https://github.com/SenSMon3/model-ferry/blob/main/README.zh-CN.md) 和 Agent 调度器 [Signal&nbsp;Yard](https://github.com/SenSMon3/signal-yard/blob/main/README.zh-CN.md)，也做了[字幕校准](https://github.com/SenSMon3/cuewarp)和 [ComfyUI 局部重绘检查](https://github.com/SenSMon3/ComfyUI-MatteCheck)的小工具。
 
-<p><a href="https://sensmon3.github.io/signal-yard/?lang=zh&amp;run=redirect&amp;step=15">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="tracks/switch-zh-dark.svg">
-    <img src="tracks/switch-zh.svg" width="100%" alt="分享链接的答案是 24 小时。文件保留 30 天的回答来晚了，没进发件箱。">
-  </picture>
-</a></p>
+- [两份退款答复为什么都没过？](https://github.com/SenSMon3/model-ferry/blob/main/docs/refund-case.zh-CN.md)
+- [多等 8 毫秒，少调 4 次模型](https://github.com/SenSMon3/batch-lane/blob/main/docs/experiment.zh-CN.md)
 
-[看回放](https://sensmon3.github.io/signal-yard/?lang=zh&run=redirect) · [本地运行](https://github.com/SenSMon3/signal-yard/blob/main/README.zh-CN.md#跑一次) · [7 个演示](https://sensmon3.github.io/demos/?lang=zh) · [English](README.md)
+[在线演示](https://sensmon3.github.io/demos/?lang=zh) · [English](README.md)
 
 Python · Java · TypeScript · Vue 3 · Redis · SQLite
