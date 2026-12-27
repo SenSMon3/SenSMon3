@@ -1,8 +1,9 @@
-I work on [Model&nbsp;Ferry](https://github.com/SenSMon3/model-ferry), an LLM gateway, and [Signal&nbsp;Yard](https://github.com/SenSMon3/signal-yard), an agent harness. I also make tools for [subtitles](https://github.com/SenSMon3/cuewarp) and [ComfyUI](https://github.com/SenSMon3/ComfyUI-MatteCheck).
+I’m building **[Signal Yard](https://github.com/SenSMon3/signal-yard)**, a Python agent harness. When the model gateway says “try again in eight seconds,” the worker picks up the next job.
 
-- [Why both refund drafts failed](https://github.com/SenSMon3/model-ferry/blob/main/docs/refund-case.md)
-- [Waiting 8 ms for a bigger batch](https://github.com/SenSMon3/batch-lane/blob/main/docs/experiment.md)
+[![Run the night shift. B04 crosses the bridge while A17 waits to retry.](demos/signal-yard.svg)](https://sensmon3.github.io/signal-yard/shift/?lang=en)
 
-[Interactive demos](https://sensmon3.github.io/demos/) · [中文](README.zh-CN.md)
+[Night shift](https://sensmon3.github.io/signal-yard/shift/?lang=en) · [Skill test](https://sensmon3.github.io/signal-yard/shift/?lang=en&view=skills) · [Return desk](https://sensmon3.github.io/signal-yard/dispatch/?lang=en&step=lost) · [Refund lab](https://sensmon3.github.io/demos/refund/?lang=en) · [All demos](https://sensmon3.github.io/demos/?lang=en) · [中文](README.zh-CN.md)
 
-Python · Java · TypeScript · Vue 3 · Redis · SQLite
+I also made [Cuewarp](https://github.com/SenSMon3/cuewarp) to retime subtitles after a cut and [MatteCheck](https://github.com/SenSMon3/ComfyUI-MatteCheck) to catch edits outside a ComfyUI mask.
+
+Python · TypeScript · Java · Vue 3 · Redis · SQLite
