@@ -1,12 +1,12 @@
-I write LLM services in Python and Java, with Vue 3 and TypeScript on the front end.
+I build LLM gateways and agent runtimes. **[Signal&nbsp;Yard](https://github.com/SenSMon3/signal-yard)** drops late replies when you change the question.
 
-[**Explore all seven demos →**](https://sensmon3.github.io/demos/) · [简体中文](https://github.com/SenSMon3/SenSMon3/blob/main/README.zh-CN.md)
+<p><a href="https://sensmon3.github.io/signal-yard/?run=redirect&amp;step=15">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="tracks/switch-dark.svg">
+    <img src="tracks/switch.svg" width="100%" alt="A follow-up switches the question from file retention to link expiry. Only the 24-hour answer reaches the outbox.">
+  </picture>
+</a></p>
 
-<p align="center">
-  <a href="https://sensmon3.github.io/model-ferry/"><img width="49%" src="demos/model-ferry.svg" alt="Model Ferry — Reroute a slow LLM request."></a>
-  <a href="https://sensmon3.github.io/triage-desk/"><img width="49%" src="demos/triage-desk.svg" alt="Triage Desk — Review AI ticket routing."></a>
-  <a href="https://sensmon3.github.io/tool-receipts/"><img width="49%" src="demos/tool-receipts.svg" alt="Tool Receipts — Retry a tool call. Print once."></a>
-  <a href="https://sensmon3.github.io/source-window/"><img width="49%" src="demos/source-window.svg" alt="Source Window — Catch stale RAG citations."></a>
-  <a href="https://sensmon3.github.io/redis-inference-queue/"><img width="49%" src="demos/redis-inference-queue.svg" alt="Redis Queue — Recover a job after a crash."></a>
-  <a href="https://sensmon3.github.io/batch-lane/"><img width="49%" src="demos/batch-lane.svg" alt="Batch Lane — 192 inputs, 12 ONNX calls."></a>
-</p>
+[Trace replay](https://sensmon3.github.io/signal-yard/?run=redirect) · [Run it](https://github.com/SenSMon3/signal-yard#run-it) · [7 demos](https://sensmon3.github.io/demos/) · [中文](README.zh-CN.md)
+
+Python · Java · TypeScript · Vue 3 · Redis · SQLite

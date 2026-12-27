@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 266" role="img" aria-labelledby="title desc">
+  <title id="title">Signal Yard · Thread 42</title>
+  <desc id="desc">The user meant the share link. The reply for revision 2 reaches the outbox before revision 1 finishes. The old reply is stale.</desc>
+  <defs>
+    <pattern id="grid" width="21" height="21" x="4" y="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#566972" opacity=".28"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, Arial, "Microsoft YaHei", sans-serif; font-size:38px; font-weight:600 }
+    .num { font-weight:740 }
+    .rev, .state { font:600 37px "SFMono-Regular", Consolas, "Liberation Mono", monospace }
+    .rev { font-size:35px }
+    @media (max-width:560px) {
+        .rev {font-size:39px}
+        .kind, .num, .state {font-size:42px}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .first {animation: late 4.4s ease-in-out 1 both}
+      .second {animation: early 4.4s ease-in-out 1 both}
+    }
+    @keyframes late {
+      0% {transform:translateX(-356px)}
+      33%,65% {transform:translateX(-208px)}
+      93%,100% {transform:translateX(0)}
+    }
+    @keyframes early {
+      0%,25% {transform:translateX(-290px)}
+      60%,100% {transform:translateX(0)}
+    }
+  </style>
+  <rect x="1.5" y="1.5" width="957" height="263" rx="19" fill="#0F1922" stroke="#31434d" stroke-width="3"/>
+  <rect x="3" y="3" width="954" height="260" rx="17" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M169 100H631" stroke="#31434d" stroke-width="12"/>
+    <path d="M169 100H631" stroke="#ff977f" stroke-width="3" stroke-dasharray="9 12"/>
+    <path d="M169 100C232 100 180 223 253 223H622" stroke="#31434d" stroke-width="12"/>
+    <path d="M169 100C232 100 180 223 253 223H622" stroke="#67e2b6" stroke-width="5"/>
+    <path d="m611 213 13 10-13 10" stroke="#67e2b6" stroke-width="5"/>
+    <path d="M630 85v30" stroke="#ff977f" stroke-width="9"/>
+    <path d="M49 100H169" stroke="#31434d" stroke-width="5"/>
+    <path d="M49 223H253" stroke="#31434d" stroke-width="4" stroke-dasharray="4 9"/>
+    <circle cx="169" cy="100" r="12" fill="#0F1922" stroke="#ff977f" stroke-width="6"/>
+    <circle cx="253" cy="223" r="12" fill="#0F1922" stroke="#67e2b6" stroke-width="6"/>
+    <circle class="first" cx="597" cy="100" r="10" fill="#ff977f" stroke="#0F1922" stroke-width="4"/>
+    <circle class="second" cx="585" cy="223" r="12" fill="#67e2b6" stroke="#0F1922" stroke-width="4"/>
+    <g stroke="#31434d" stroke-width="3">
+      <path d="M661 133H926"/><path d="M650 122v22"/>
+    </g>
+  </g>
+  <g fill="#f0f6fa"><g transform="translate(0 0)">
+    <text class="rev" x="31" y="79" fill="#ff977f">rev 1</text>
+    <text class="kind" x="251" y="69">File</text>
+    <text class="num" x="398" y="69">30 days</text>
+    <circle cx="699" cy="69" r="22" fill="#ff977f"/>
+    <path d="M-8-8 8 8M-8 8 8-8" transform="translate(699 69)" stroke="#0F1922" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text class="state" x="741" y="81" fill="#ff977f">stale</text>
+  </g><g transform="translate(0 123)">
+    <text class="rev" x="31" y="79" fill="#67e2b6">rev 2</text>
+    <text class="kind" x="251" y="69">Link</text>
+    <text class="num" x="398" y="69">24 hours</text>
+    <circle cx="699" cy="69" r="22" fill="#67e2b6"/>
+    <path d="m-10 0 7 7 14-16" transform="translate(699 69)" stroke="#0F1922" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text class="state" x="741" y="81" fill="#67e2b6">outbox</text>
+  </g></g>
+</svg>
