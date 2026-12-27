@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" role="img" aria-labelledby="title desc">
+  <title id="title">Model Ferry</title>
+  <desc id="desc">小船在收到第一段文本前，改向备用模型服务。</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #163642 }
+    .name { font-size: 23px; font-weight: 700; letter-spacing: -.75px }
+    .detail { font-size: 16px; fill: #34515a }
+    .short { display: none }
+    @media (max-width: 312px) {
+      .name { font-size: 31px; letter-spacing: -1.2px }
+      .detail, .link { display: none }
+      .short { display: inline; font-size: 26px; fill: #34515a }
+    }
+    .ship { animation: sail 10s ease-in-out 0s infinite }
+    .wake { animation: rise 2.7s ease-in-out infinite }
+    .beacon { animation: signal 10s ease-in-out 0s infinite }
+    @keyframes sail {
+      0% { transform: translate(0,0) }
+      11%, 15% { transform: translate(20px,-15px) }
+      21% { transform: translate(13px,1px) }
+      26%, 30% { transform: translate(20px,18px) }
+      43%, 100% { transform: translate(0,0) }
+    }
+    @keyframes rise { 50% { transform: translateY(-1.8px) } }
+    @keyframes signal {
+      0%, 11% { fill: #ffce68 }
+      14%, 85% { fill: #ed7652 }
+      90%, 100% { fill: #ffce68 }
+    }
+    @media (max-width: 188px) {
+      .name { font-size: 32px; letter-spacing: -1.4px }
+      .short { font-size: 28px; letter-spacing: -.8px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+    }
+  </style>
+  <rect width="400" height="100" rx="13" fill="#E6F3EF"/>
+  <circle cx="66" cy="50" r="38" fill="#B8E1D9"/>
+  <g fill="none" stroke="#163642" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="link" d="M368 31l12-12m-10 0h10v10" opacity=".65"/>
+    <circle cx="43" cy="32" r="14" fill="#ffbf5b" stroke="none"/>
+    <path d="M15 45h35m-16-6h29m17 21h24M19 78h43m8 7h33" stroke="#76afa7" stroke-width="1.5"/>
+    <path d="M14 29q5-2 8 2q1-5 6-5m32-7q4-1 7 2q2-4 6-4" stroke-width="1.7"/>
+    <path d="M30 61Q66 29 105 35M30 62Q68 91 104 75" stroke="#387a78" stroke-dasharray="2 5" stroke-width="1.7"/>
+    <path d="M102 35v-9l6-6 6 6v9m-15 0h18m-9-15v-6" fill="#fffaf0"/>
+    <circle class="beacon" cx="108" cy="14" r="3.5" fill="#ed7652"/>
+    <path d="M102 75v-9l6-6 6 6v9m-15 0h18m-9-15v-6" fill="#fffaf0"/>
+    <circle cx="108" cy="54" r="3.5" fill="#2db390"/>
+    <path d="M108 30v4m0 36v4" stroke-width="4"/>
+    <g class="ship">
+      <g class="wake">
+        <path d="M11 61h17m-10-6h16M8 66h20" stroke-width="1.5"/>
+        <path d="M35 58v-9h31v9M43 49v-9h15l4 9" fill="#fffef4"/>
+        <path d="M41 40h18m-13-1v-9l8 3-8 3" fill="#ee7146"/>
+        <path d="M40 54h5m5 0h5m5 0h2m-15-9h8" stroke-width="2.7"/>
+        <path d="M26 58h36l5-3h10L65 68H35Z" fill="#1d978b"/>
+        <path d="M32 64h35l-3 4H35Z" fill="#163642"/>
+        <path d="M23 70q4-3 8 0t8 0 8 0 8 0 8 0 8 0" stroke="#297a78"/>
+      </g>
+    </g>
+  </g>
+  <text x="133" y="45" class="name">Model Ferry</text>
+  <text x="133" y="71" class="detail">首字超时，切到备用节点</text>
+  <text x="133" y="77" class="short">网关切换</text>
+</svg>

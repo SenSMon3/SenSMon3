@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" role="img" aria-labelledby="title desc">
+  <title id="title">Redis Queue</title>
+  <desc id="desc">新的消费者接手 Redis Streams 中待确认的任务。</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #163642 }
+    .name { font-size: 23px; font-weight: 700; letter-spacing: -.75px }
+    .detail { font-size: 16px; fill: #34515a }
+    .short { display: none }
+    @media (max-width: 312px) {
+      .name { font-size: 31px; letter-spacing: -1.2px }
+      .detail, .link { display: none }
+      .short { display: inline; font-size: 26px; fill: #34515a }
+    }
+    .job { animation: transfer 10s ease-in-out -3.3s infinite }
+    .a { animation: crash 10s ease-in-out -3.3s infinite }
+    .b { animation: commit 10s ease-in-out -3.3s infinite; transform-origin: 99px 31px }
+    .belt { animation: drive 10s ease-in-out -3.3s infinite }
+    @keyframes transfer {
+      0%, 100% { transform: translateX(0) }
+      2% { opacity: 0 }
+      3% { opacity: 0; transform: translateX(-60px) }
+      6%, 15% { opacity: 1; transform: translateX(-60px) }
+      28%, 100% { opacity: 1; transform: translateX(0) }
+    }
+    @keyframes drive { 0%, 15% { stroke-dashoffset: 60 } 28%, 100% { stroke-dashoffset: 0 } }
+    @keyframes crash { 4%, 11% { fill: #68c4ae } 14%, 100% { fill: #f58468 } }
+    @keyframes commit { 3%, 26% { transform: scale(0) } 31% { transform: scale(1.14) } 34%, 100% { transform: scale(1) } }
+    @media (max-width: 188px) {
+      .name { font-size: 32px; letter-spacing: -1.4px }
+      .short { font-size: 28px; letter-spacing: -.8px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+    }
+  </style>
+  <rect width="400" height="100" rx="13" fill="#FFEDE8"/>
+  <circle cx="66" cy="50" r="38" fill="#FAC7BA"/>
+  <g fill="none" stroke="#163642" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="link" d="M368 31l12-12m-10 0h10v10" opacity=".65"/>
+    <path d="M20 85h83m-61 4h29" stroke="#e1a191" stroke-width="1.4"/>
+    <rect x="24" y="17" width="28" height="23" rx="5" fill="#fffaf1"/>
+    <rect x="80" y="17" width="28" height="23" rx="5" fill="#fffaf1"/>
+    <g font-weight="700" stroke="none" font-size="15" text-anchor="middle">
+      <text x="38" y="34">A</text><text x="94" y="34">B</text>
+    </g>
+    <path d="M56 29h17m-5-5 5 5-5 5" stroke-width="2.4"/>
+    <circle class="a" cx="24" cy="19" r="5" fill="#f58468"/>
+    <g class="b"><circle cx="107" cy="20" r="9" fill="#26967e"/><path d="M103 20l3 3 5-6" stroke="#fffdf5"/></g>
+    <path d="M27 75v9m79-9v9" stroke-width="4"/>
+    <rect x="14" y="66" width="105" height="13" rx="6.5" fill="#fff9ef"/>
+    <path class="belt" d="M23 72.5h88" stroke-width="5" stroke-dasharray=".1 9.9"/>
+    <g class="job">
+      <path d="M78 49l15-5 16 5v14l-16 4-15-4Z" fill="#e85a48"/>
+      <path d="M78 49l15 4 16-4m-31 7 15 4 16-4" stroke-width="1.6"/>
+      <path d="M84 49l10-3 8 2-9 3Z" fill="#ffb984" stroke="none"/>
+      <path d="M83 54l5 1m-5 5 5 1" stroke="#fff" stroke-width="1.4"/>
+    </g>
+  </g>
+  <text x="133" y="45" class="name">Redis Queue</text>
+  <text x="133" y="71" class="detail">进程退出后，接手未完成的任务</text>
+  <text x="133" y="77" class="short">任务接管</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" role="img" aria-labelledby="title desc">
+  <title id="title">Tool Receipts</title>
+  <desc id="desc">LangGraph 恢复后重试，打印服务返回原来的面单。</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #163642 }
+    .name { font-size: 23px; font-weight: 700; letter-spacing: -.75px }
+    .detail { font-size: 16px; fill: #34515a }
+    .short { display: none }
+    @media (max-width: 312px) {
+      .name { font-size: 31px; letter-spacing: -1.2px }
+      .detail, .link { display: none }
+      .short { display: inline; font-size: 26px; fill: #34515a }
+    }
+    .paper { animation: print 10s ease-in-out -6.55s infinite }
+    .retry { animation: retry 10s ease-in-out -6.55s infinite; transform-origin: 100px 30px }
+    .led { animation: led 10s ease-in-out -6.55s infinite }
+    @keyframes print {
+      0%, 100% { transform: translateY(0) }
+      5%, 10% { transform: translateY(-25px) }
+      15% { transform: translateY(-13px) }
+      18%, 100% { transform: translateY(0) }
+    }
+    @keyframes retry {
+      0%, 18% { transform: rotate(0) }
+      36%, 100% { transform: rotate(360deg) }
+    }
+    @keyframes led { 14%, 22% { fill: #f07a58 } 0%, 32%, 100% { fill: #5fe6c0 } }
+    @media (max-width: 188px) {
+      .name { font-size: 32px; letter-spacing: -1.4px }
+      .short { font-size: 28px; letter-spacing: -.8px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+    }
+  </style>
+  <rect width="400" height="100" rx="13" fill="#EEEDFC"/>
+  <circle cx="66" cy="50" r="38" fill="#D2CBFA"/>
+  <g fill="none" stroke="#163642" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="link" d="M368 31l12-12m-10 0h10v10" opacity=".65"/>
+    <path d="M19 76h91m-87 5h72" stroke="#aba2d5" stroke-width="1.6"/>
+    <path d="M34 33v-7a18 12 0 0 1 36-1H56v8Z" fill="#9488de"/>
+    <path d="M45 35V23A10 10 0 0 1 55 13h22a9 9 0 0 0-9 9v13Z" fill="#fffdf6"/>
+    <path d="M27 41l7-10h51l8 10v26H27z" fill="#e9e4fc"/>
+    <rect x="25" y="39" width="70" height="32" rx="5" fill="#8e7ad4"/>
+    <rect x="33" y="51" width="53" height="11" rx="3" fill="#163642"/>
+    <circle class="led" cx="84" cy="45" r="3.5" fill="#5fe6c0"/>
+    <path d="M34 45h7m5 0h3"/>
+    <clipPath id="slot"><path d="M32 56h54v36H32z"/></clipPath>
+    <g clip-path="url(#slot)">
+      <g class="paper">
+        <path d="M39 27h41v58l-5-3-5 3-5-3-5 3-5-3-5 3-5-3-6 3Z" fill="#fffdf5"/>
+        <path d="M46 62h11m4 0h6m-21 7v8m4-8v7m9-7v8m4-8v7m8-7v8" stroke-width="1.5"/>
+        <path d="M54 69v8m13-8v8" stroke-width="3"/>
+      </g>
+    </g>
+    <g class="retry">
+      <circle cx="100" cy="30" r="16" fill="#fffdf6"/>
+      <path d="M107 27a8 8 0 0 0-14 0m-1-5v6h6m-5 5a8 8 0 0 0 14 0m1 5v-6h-6" stroke="#6152ac" stroke-width="2.3"/>
+    </g>
+  </g>
+  <text x="133" y="45" class="name">Tool Receipts</text>
+  <text x="133" y="71" class="detail">重试打印，只出一张面单</text>
+  <text x="133" y="77" class="short">工具重试</text>
+</svg>
