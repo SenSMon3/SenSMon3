@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" role="img" aria-labelledby="title desc">
+  <title id="title">Source Window</title>
+  <desc id="desc">A refund policy changes from ten days to three.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #163642 }
+    .name { font-size: 23px; font-weight: 700; letter-spacing: -.75px }
+    .detail { font-size: 16px; fill: #34515a }
+    .short { display: none }
+    @media (max-width: 312px) {
+      .name { font-size: 31px; letter-spacing: -1.2px }
+      .detail, .link { display: none }
+      .short { display: inline; font-size: 26px; fill: #34515a }
+    }
+    .glass { animation: inspect 10s ease-in-out -4.95s infinite }
+    .strike { animation: edit 10s ease-in-out -4.95s infinite; transform-origin: 24px 44px }
+    @keyframes inspect {
+      0%, 100% { transform: translate(0,0) }
+      9% { transform: translate(-17px,-8px) }
+      14%, 19% { transform: translate(-46px,-5px) }
+      28%, 100% { transform: translate(0,0) }
+    }
+    @keyframes edit { 4%, 14% { transform: scaleX(0) } 20%, 100% { transform: scaleX(1) } }
+    @media (max-width: 188px) {
+      .name { font-size: 32px; letter-spacing: -1.4px }
+      .short { font-size: 28px; letter-spacing: -.8px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+    }
+  </style>
+  <rect width="400" height="100" rx="13" fill="#E9F2FC"/>
+  <circle cx="66" cy="50" r="38" fill="#BBD9F6"/>
+  <g fill="none" stroke="#163642" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="link" d="M368 31l12-12m-10 0h10v10" opacity=".65"/>
+    <path d="M16 80h62m16 3h18m-45 3h21" stroke="#8bb9e3" stroke-width="1.5"/>
+    <g transform="rotate(-8 40 50)">
+      <rect x="17" y="21" width="46" height="54" rx="3" fill="#f9fcff"/>
+      <path d="M25 29h21m-21 31h27m-27 6h18" stroke="#84a4c6"/>
+      <text x="40" y="52" text-anchor="middle" font-size="19" font-weight="700" stroke="none">10</text>
+      <path class="strike" d="M26 49l28-9" stroke="#d84c33" stroke-width="3.4"/>
+    </g>
+    <path d="M62 15h31l12 12v45H62Z" fill="#fffef9"/>
+    <path d="M93 15v12h12" fill="#97c7e7"/>
+    <path d="M70 23h14m-14 6h12m-12 35h14" stroke="#7798ba"/>
+    <circle cx="84" cy="48" r="14" stroke="none" fill="#ffdb74"/>
+    <text x="84" y="56" text-anchor="middle" font-size="23" font-weight="700" stroke="none">3</text>
+    <g class="glass">
+      <path d="M96 61l17 17" stroke-width="9"/>
+      <path d="M96 61l17 17" stroke="#4388c1" stroke-width="5"/>
+      <circle cx="84" cy="48" r="19" stroke-width="3"/>
+      <path d="M70 46q1-7 9-11" stroke="#fff" stroke-width="3"/>
+    </g>
+  </g>
+  <text x="133" y="45" class="name">Source Window</text>
+  <text x="133" y="71" class="detail">Catch stale RAG citations.</text>
+  <text x="133" y="77" class="short">RAG citations</text>
+</svg>
