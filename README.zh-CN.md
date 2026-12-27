@@ -1,6 +1,6 @@
 我用 Python 和 Java 写大模型服务，前端用 Vue 3 和 TypeScript。
 
-[**打开演示合集 →**](https://sensmon3.github.io/demos/?lang=zh) · [English](https://github.com/SenSMon3/SenSMon3/blob/main/README.md)
+[**查看全部 7 个演示 →**](https://sensmon3.github.io/demos/?lang=zh) · [English](https://github.com/SenSMon3/SenSMon3/blob/main/README.md)
 
 <p align="center">
   <a href="https://sensmon3.github.io/model-ferry/?lang=zh"><img width="49%" src="demos/zh-CN/model-ferry.svg" alt="Model Ferry — 首字超时，切到备用节点"></a>
